@@ -1,13 +1,33 @@
 .header {
-    background-color: rgb(97, 82, 82);
-    color: white;
+    background-color: rgb(95, 195, 126);
+    color: black;
+    /* Moves to right */
+    display: flex;
+    justify-content: space-between;
+}
+.menu {
+    display: flex;
+}
+.menu li {
+    list-style-type: none;
+    margin: 5px;
+}
+.menu li a {
+    text-decoration: none;
+    color: black;
 }
 .footer {
-    background-color: rgb(97, 82, 82);
-    color: white;
+    background-color: rgba(99, 214, 118, 0.46);
+    color: black;
 }
 
 .container {
     margin: 0px;
-    
+}
+.box {
+    background-color: #166534;
+    padding: 20px;
+    margin: 40px;
+    border-radius:10px;
+    color: white;
 }
