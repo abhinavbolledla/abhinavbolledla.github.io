@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Login Page</title>
 </head>
 <body>
-    <h1 align="center">Web app 1</h1>
-    <div>
-        <p><input type="text" /></p>
-        <p><input type="password" /></p>
-        <p><button type="button">Login</button></p>
-        <hr>
-        <p><button type="button">Register</button></p>
+    <div class="l-box" align="center" justfy-content="center">
+        <h2 align="center">Login</h2>
+        <p style="display:flex">Username: <input type="text" placeholder="Username"/></p>
+        <p style="display:flex">Password: <input type="password" placeholder="Password"/></p>
+        <p><button class="login-btn" onclick="dispMessage()">Login</button></p>
+        <hr color="black"/>
+        <p><button class="register-btn">Create Account</button></p>
     </div>
 </body>
 </html>
